@@ -28,14 +28,3 @@ Hobbys
 <hr/>
 
   
-```JavaScript
-function climb(mountainHeight) {
-            if (mountainHeight <= 0) {
-                console.log("The peak is just another step in the journey.");
-                return;
-            }
-            console.log("Every step counts: " + mountainHeight + " left.");
-            climb(mountainHeight - 1);
-        }
-        climb(100);
-```
