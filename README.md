@@ -21,10 +21,6 @@ Hobbys
 
   If you need help or you want to ask me something then below you have some options, i will answer as soon as i'm available
 
-<div>
-    <a href="https://www.linkedin.com/in/esteban-durante/" target="_blank"><img src="https://www.logo.wine/a/logo/LinkedIn/LinkedIn-Icon-Logo.wine.svg" height="50px" width="50px"></a>
-    <a href="mailto:estebandurante194@gmail.com"><img src="https://www.svgrepo.com/show/223047/gmail.svg" height="50px" width="50px"/></a>
-</div>
 <hr/>
 
   
